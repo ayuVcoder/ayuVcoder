@@ -9,3 +9,15 @@
   <a href="YOUR_INTERNSHALA_PROFILE_URL" target="_blank"><img src="assets/btn-internshala.svg" height="40" alt="Internshala" /></a>&nbsp;
   <a href="mailto:ayuvcoder@gmail.com"><img src="assets/btn-contact.svg" height="40" alt="Contact" /></a>
 </p>
+
+<br />
+
+<p align="center">
+  <img src="assets/stats-row.svg" width="100%" alt="Quick-Stat Status Cards" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="assets/focus.svg" width="100%" alt="Current Focus and What I am Building" />
+</p>
