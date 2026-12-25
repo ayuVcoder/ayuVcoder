@@ -1,0 +1,43 @@
+name: Build Hero Workstation Banner
+
+on:
+  push:
+    paths:
+      - "scripts/build_hero.py"
+      - "assets/Avatar.png"
+      - "assets/avatar.png"
+      - "Avatar.png"
+      - ".github/workflows/build-hero.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-hero:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: pip install pillow
+
+      - name: Generate assets/hero.svg
+        run: python scripts/build_hero.py
+
+      - name: Commit updated hero.svg
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain assets/hero.svg)" ]; then
+            git add assets/hero.svg
+            git commit -m "chore: update hero workstation banner"
+            git push
+          fi
+          
