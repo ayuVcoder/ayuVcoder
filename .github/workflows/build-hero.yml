@@ -30,8 +30,9 @@ jobs:
 
       - name: Generate SVG assets
         run: |
-          python scripts/build_hero.py
-          python scripts/build_pills.py
+          for script in scripts/build_*.py; do
+            python "$script"
+          done
 
       - name: Commit updated SVG assets
         run: |
