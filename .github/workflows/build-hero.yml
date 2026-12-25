@@ -1,9 +1,9 @@
-name: Build Hero Workstation Banner
+name: Build Profile SVG Assets
 
 on:
   push:
     paths:
-      - "scripts/build_hero.py"
+      - "scripts/**"
       - "assets/Avatar.png"
       - "assets/avatar.png"
       - "Avatar.png"
@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 jobs:
-  build-hero:
+  build-assets:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -28,16 +28,17 @@ jobs:
       - name: Install Pillow
         run: pip install pillow
 
-      - name: Generate assets/hero.svg
-        run: python scripts/build_hero.py
+      - name: Generate SVG assets
+        run: |
+          python scripts/build_hero.py
+          python scripts/build_pills.py
 
-      - name: Commit updated hero.svg
+      - name: Commit updated SVG assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain assets/hero.svg)" ]; then
-            git add assets/hero.svg
-            git commit -m "chore: update hero workstation banner"
+          if [ -n "$(git status --porcelain assets/)" ]; then
+            git add assets/*.svg
+            git commit -m "chore: update profile SVG assets"
             git push
           fi
-          
