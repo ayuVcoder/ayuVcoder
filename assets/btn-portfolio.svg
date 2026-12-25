@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 40" width="162" height="40" role="img" aria-label="Portfolio">
+  <defs>
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b1136"/>
+      <stop offset="100%" stop-color="#110922"/>
+    </linearGradient>
+    <linearGradient id="pillBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5c542"/>
+      <stop offset="55%" stop-color="#9e7220"/>
+      <stop offset="100%" stop-color="#7c4dff"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', Roboto, Ubuntu, Cantarell, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="159" height="37" rx="18.5" fill="url(#pillBg)" stroke="url(#pillBorder)" stroke-width="1.4"/>
+
+  <path d="M19 20.5 L26 14.5 L33 20.5 M21 19.5 V26 H31 V19.5" fill="none" stroke="#f5c542" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="84" y="24.5" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#f3edf9">Portfolio</text>
+
+  <path d="M137 23 L144 16 M139 16 L144 16 L144 21" fill="none" stroke="#f5c542" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
