@@ -65,3 +65,24 @@
     <li><a href="https://github.com/ayuVcoder/markdown-to-html-converter" target="_blank"><b>Markdown-to-HTML Converter</b></a> — Python converter turning Markdown documents into clean HTML.</li>
   </ul>
 </details>
+
+<br />
+
+<p align="center">
+  <img src="assets/header-analytics.svg" width="100%" alt="GitHub Activity and Live Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ayuVcoder&show_icons=true&bg_color=130a26&title_color=f5c542&text_color=ede7f6&icon_color=b388ff&border_color=9e7220&border_radius=12" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayuVcoder&layout=compact&bg_color=130a26&title_color=f5c542&text_color=ede7f6&border_color=9e7220&border_radius=12" height="165" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ayuVcoder&background=130a26&border=9e7220&stroke=453075&ring=f5c542&fire=f5c542&currStreakNum=ede7f6&sideNums=ede7f6&currStreakLabel=f5c542&sideLabels=b388ff&dates=9a87bd&border_radius=12" width="68%" alt="GitHub Streak Stats" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Terminal Footer" />
+</p>
