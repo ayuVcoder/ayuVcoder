@@ -21,3 +21,47 @@
 <p align="center">
   <img src="assets/focus.svg" width="100%" alt="Current Focus and What I am Building" />
 </p>
+
+<br />
+
+<p align="center">
+  <img src="assets/toolkit.svg" width="100%" alt="Tech Toolkit" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="assets/header-projects.svg" width="100%" alt="Featured Builds" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ayuvcoder.github.io/Aloud/" target="_blank"><b>Aloud — AI Web App ↗</b></a><br />
+      Gemini API-powered browser application built for the PromptWars x Vantix AI Hackathon (Top 10).
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ayuvcoder.github.io/CodeAlpha_Portfolio/" target="_blank"><b>Developer Portfolio ↗</b></a><br />
+      Responsive personal developer site built with HTML5, CSS3, and JavaScript.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ayuvcoder.github.io/CodeAlpha_ImageGallery/" target="_blank"><b>Museum of NightCafe ↗</b></a><br />
+      Curated interactive web gallery showcasing AI-generated digital artwork.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ayuvcoder.github.io/CodeAlpha_Calculator/" target="_blank"><b>Dark-Themed Web Calculator ↗</b></a><br />
+      Clean browser-based arithmetic utility with dark UI styling and keyboard-ready controls.
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>More builds (Python utilities)</b></summary>
+  <br />
+  <ul>
+    <li><a href="https://github.com/ayuVcoder/currency-converter-dashboard" target="_blank"><b>Currency Converter Dashboard</b></a> — Python currency conversion utility.</li>
+    <li><a href="https://github.com/ayuVcoder/markdown-to-html-converter" target="_blank"><b>Markdown-to-HTML Converter</b></a> — Python converter turning Markdown documents into clean HTML.</li>
+  </ul>
+</details>
