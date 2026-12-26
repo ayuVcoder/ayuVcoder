@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 34" width="900" height="34" role="img" aria-label="GitHub Activity and Live Stats">
+  <style>
+    .mono { font-family: 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+  <text x="8" y="24" class="mono" font-size="16" font-weight="700">
+    <tspan fill="#f5c542">0x04</tspan>
+    <tspan fill="#7c4dff"> // </tspan>
+    <tspan fill="#f3edf9">github activity &amp; live stats</tspan>
+  </text>
+</svg>
